@@ -49,4 +49,4 @@ n=20 is small; strata have 4 utterances each. One speaker, one accent, one recor
 
 ## Code
 
-Harness, test set, and telephony conversion: **[repo link]** (MIT, no Gnani data included — just the evaluation methodology and normalisation pipeline, reusable against any STT API)
+Harness, test set, and telephony conversion: **[[repo link](https://github.com/priyalrathore003/hinglish-asr-eval)]** (MIT, no Gnani data included — just the evaluation methodology and normalisation pipeline, reusable against any STT API)
